@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & Accessibility Service -->
+    <string name="app_name">AdVeil</string>
+    <string name="app_tagline">Background ad hider &amp; auto-closer</string>
+    <string name="accessibility_service_summary">Automatically hides, mutes, and closes full-screen ads in the background.</string>
+    <string name="accessibility_service_description">AdVeil detects when full-screen ads open in games and apps, displays a pure black screen while muting media audio, and automatically clicks close or skip buttons once your reward is ready so you return seamlessly to your app. AdVeil works 100% offline with zero network permissions.</string>
+
+    <!-- MainActivity Dashboard -->
+    <string name="status_active_title">Protection Active</string>
+    <string name="status_active_subtitle">Monitoring supported apps for ads in the background.</string>
+    <string name="status_paused_title">Protection Paused</string>
+    <string name="status_paused_subtitle">Accessibility Service is connected, but protection is toggled off.</string>
+    <string name="status_disabled_title">Accessibility Service Disabled</string>
+    <string name="status_disabled_subtitle">Enable AdVeil in Accessibility Settings to hide and auto-close ads.</string>
+    <string name="status_disconnected_title">Service Reconnecting</string>
+    <string name="status_disconnected_subtitle">AdVeil is enabled in Settings but not currently running. Toggle it off and back on.</string>
+    <string name="btn_enable_accessibility">Enable Accessibility Service</string>
+    <string name="btn_manage_service">Manage Service</string>
+    <string name="error_open_settings">Unable to open system settings on this device.</string>
+
+    <!-- Android 13–15 Restricted Settings 3-Step Guide -->
+    <string name="restricted_guide_title">Android 13–15 Restricted Settings Guide</string>
+    <string name="restricted_guide_subtitle">Required once for sideloaded APKs</string>
+    <string name="restricted_guide_step_1">1. Tap \"Enable Accessibility Service\" above, select AdVeil, and dismiss the Restricted Setting notice so Android unlocks the option.</string>
+    <string name="restricted_guide_step_2">2. Tap \"Open App Info\" below, open the ⋮ menu (top-right, or bottom on Samsung), choose \"Allow restricted settings\", and confirm your screen lock.</string>
+    <string name="restricted_guide_step_3">3. Return to Accessibility Settings and switch AdVeil ON.</string>
+    <string name="btn_open_app_info">Open App Info</string>
+
+    <!-- Master Switch & Stats -->
+    <string name="master_switch_title">Background Ad Protection</string>
+    <string name="master_switch_on">Active — ads will be hidden, muted, and auto-closed</string>
+    <string name="master_switch_off">Paused — ads will play normally</string>
+    <string name="stats_ads_hidden_label">Ads Hidden</string>
+    <string name="stats_time_saved_label">Time Saved</string>
+
+    <!-- Navigation Cards -->
+    <string name="nav_app_filter_title">App Filter</string>
+    <string name="nav_app_filter_summary_all">All apps active (%1$d excluded)</string>
+    <string name="nav_app_filter_summary_all_none">Active across all apps</string>
+    <string name="nav_app_filter_summary_allowlist">Only %1$d selected apps active</string>
+    <string name="nav_settings_title">Automation Settings</string>
+    <string name="nav_settings_summary">Watch-Ad triggers: %1$s · Redirect guard: %2$s</string>
+    <string name="nav_simulator_title">Test Ad Simulator</string>
+    <string name="nav_simulator_summary">Test blackout, mute &amp; auto-close right now</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <!-- AppFilterActivity -->
+    <string name="title_app_filter">App Filter</string>
+    <string name="filter_mode_all">All Apps</string>
+    <string name="filter_mode_only_selected">Only Selected</string>
+    <string name="filter_mode_all_hint">Switch OFF any app you want AdVeil to skip.</string>
+    <string name="filter_mode_only_selected_hint">Switch ON only the apps where AdVeil should hide ads.</string>
+    <string name="filter_search_hint">Search installed apps…</string>
+    <string name="filter_simulator_notice">AdVeil\'s built-in Test Ad Simulator is always enabled for testing.</string>
+    <string name="filter_empty_state">No matching apps found.</string>
+    <string name="filter_loading">Loading installed apps…</string>
+
+    <!-- SettingsActivity -->
+    <string name="title_settings">Automation Settings</string>
+    <string name="action_reset_defaults">Reset</string>
+    <string name="settings_reset_done">Automation settings reset to defaults.</string>
+    <string name="settings_section_triggers">Trigger Detection</string>
+    <string name="settings_watch_ad_title">Detect \"Watch Ad\" Button Clicks</string>
+    <string name="settings_watch_ad_subtitle">Arms a 6-second window when you tap native \"Watch Ad\" buttons to catch custom WebView ads.</string>
+    <string name="settings_custom_keywords_label">Custom trigger keywords (comma-separated)</string>
+    <string name="settings_custom_keywords_hint">e.g. bonus spin, claim video, free gems</string>
+    <string name="settings_custom_keywords_count">%1$d custom keyword(s) active</string>
+    <string name="btn_save_keywords">Save Keywords</string>
+    <string name="settings_keywords_saved">Saved %1$d custom keyword(s).</string>
+    <string name="settings_section_guards">Safety Guards</string>
+    <string name="settings_redirect_guard_title">Store &amp; Browser Redirect Guard</string>
+    <string name="settings_redirect_guard_subtitle">Automatically presses Back if an ad tries to open Google Play or a browser.</string>
+    <string name="settings_corner_fallback_title">Corner-Tap Fallback for Canvas Ads</string>
+    <string name="settings_corner_fallback_subtitle">Uses a guarded top-corner tap when playable HTML5 ads expose no close button.</string>
+    <string name="settings_section_timings">Timing &amp; Failsafe</string>
+    <string name="settings_min_wait_title">Heuristic Close Wait Delay</string>
+    <string name="settings_min_wait_subtitle">Minimum seconds before unlabeled corner icons may be tapped.</string>
+    <string name="settings_fallback_back_title">Fallback Back Timeout</string>
+    <string name="settings_fallback_back_subtitle">Seconds before attempting Back if no close button is found.</string>
+    <string name="settings_failsafe_title">Maximum Failsafe Timeout</string>
+    <string name="settings_failsafe_subtitle">Always dismiss blackout and restore audio after this duration.</string>
+    <string name="settings_seconds_value">%1$ds</string>
+
+    <!-- Blackout Overlay (Exact User-Requested Strings) -->
+    <string name="overlay_title">Playing ad in background.</string>
+    <string name="overlay_btn_show_ad">Show Ad</string>
+    <string name="overlay_phase_waiting">Waiting for ad to finish…</string>
+    <string name="overlay_phase_countdown">Waiting for ad (%1$ds left)…</string>
+    <string name="overlay_phase_closing">Closing ad…</string>
+    <string name="overlay_phase_resuming">Keeping reward safe…</string>
+    <string name="overlay_phase_redirect">Returning from redirect…</string>
+    <string name="overlay_status_format">%1$s · %2$s</string>
+
+    <!-- Built-in Test Ad Simulator -->
+    <string name="title_simulator">Test Ad Simulator</string>
+    <string name="sim_service_ready">AdVeil Service Active — ready to test</string>
+    <string name="sim_service_not_ready">AdVeil Service Inactive — tap to enable first</string>
+    <string name="sim_coins_label">Simulated Reward Balance</string>
+    <string name="sim_coins_value">%1$d Coins</string>
+    <string name="sim_btn_reset_coins">Reset</string>
+    <string name="sim_btn_watch_ad">Watch Ad (+100 Coins)</string>
+    <string name="sim_btn_watch_ad_cd">Watch Ad</string>
+    <string name="sim_switch_lose_reward">Simulate early \"Lose reward?\" prompt</string>
+    <string name="sim_result_idle">Turn up media volume and tap \"Watch Ad (+100 Coins)\" to verify blackout, muting, and auto-close.</string>
+    <string name="sim_result_rewarded">Reward claimed: +100 Coins!</string>
+    <string name="sim_result_cancelled">Ad closed early — no reward</string>
+    <string name="sim_player_badge">SIMULATED REWARDED AD</string>
+    <string name="sim_player_countdown">Reward in %1$ds</string>
+    <string name="sim_player_reward_granted">Reward granted</string>
+    <string name="sim_player_endcard_countdown">Closing in %1$ds</string>
+    <string name="sim_player_audio_playing">Playing test audio on STREAM_MUSIC…</string>
+    <string name="sim_player_cta_install">Install Now</string>
+    <string name="sim_player_cta_download">Download</string>
+    <string name="sim_player_forward_text">&gt;&gt;</string>
+    <string name="sim_player_forward_cd">Next</string>
+    <string name="sim_player_close_text">X</string>
+    <string name="sim_player_close_cd">Close ad</string>
+    <string name="sim_lose_reward_title">Lose reward?</string>
+    <string name="sim_lose_reward_message">You will lose your reward if you close now.</string>
+    <string name="sim_lose_reward_resume">Resume</string>
+    <string name="sim_lose_reward_close">Close</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back">Navigate up</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_expand_guide">Toggle Restricted Settings guide</string>
+</resources>

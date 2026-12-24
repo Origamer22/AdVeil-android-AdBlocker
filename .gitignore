@@ -1,0 +1,23 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Local configuration & secrets
+local.properties
+keystore/*.jks
+keystore/*.keystore
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# Agent metadata
+.agents/

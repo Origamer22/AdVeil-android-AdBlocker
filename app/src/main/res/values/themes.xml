@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AdVeil" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Core AMOLED Background & Surface Tokens -->
+        <item name="android:windowBackground">@color/adveil_black</item>
+        <item name="android:colorBackground">@color/adveil_black</item>
+        <item name="colorOnBackground">@color/adveil_on_surface</item>
+
+        <item name="colorSurface">@color/adveil_black</item>
+        <item name="colorOnSurface">@color/adveil_on_surface</item>
+        <item name="colorSurfaceVariant">@color/adveil_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/adveil_on_surface_variant</item>
+
+        <item name="colorSurfaceDim">@color/adveil_surface_dim</item>
+        <item name="colorSurfaceBright">@color/adveil_surface_bright</item>
+        <item name="colorSurfaceContainerLowest">@color/adveil_surface_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/adveil_surface_low</item>
+        <item name="colorSurfaceContainer">@color/adveil_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/adveil_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/adveil_surface_container_highest</item>
+
+        <item name="colorSurfaceInverse">@color/adveil_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/adveil_inverse_on_surface</item>
+        <item name="colorOutline">@color/adveil_outline</item>
+        <item name="colorOutlineVariant">@color/adveil_outline_variant</item>
+
+        <!-- Primary / Secondary / Error -->
+        <item name="colorPrimary">@color/adveil_primary</item>
+        <item name="colorOnPrimary">@color/adveil_on_primary</item>
+        <item name="colorPrimaryContainer">@color/adveil_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/adveil_on_primary_container</item>
+
+        <item name="colorSecondary">@color/adveil_secondary</item>
+        <item name="colorOnSecondary">@color/adveil_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/adveil_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/adveil_on_secondary_container</item>
+
+        <item name="colorError">@color/adveil_error</item>
+        <item name="colorOnError">@color/adveil_on_error</item>
+        <item name="colorErrorContainer">@color/adveil_error_container</item>
+        <item name="colorOnErrorContainer">@color/adveil_on_error_container</item>
+
+        <!-- Dark Status Bar Icons (API 23+, safe at minSdk=26; statusBarColor/navigationBarColor omitted as deprecated in API 35) -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Base.Theme.AdVeil.Fullscreen" parent="Theme.AdVeil">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Theme.AdVeil.Fullscreen" parent="Base.Theme.AdVeil.Fullscreen" />
+</resources>

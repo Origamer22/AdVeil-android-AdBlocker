@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer indigo shield (within 66dp safe zone around 54,54) -->
+    <path
+        android:fillColor="@color/adveil_icon_shield_accent"
+        android:pathData="M54,23L31,32.5V51.5C31,66.2 40.8,79.6 54,84.5C67.2,79.6 77,66.2 77,51.5V32.5L54,23Z" />
+    <!-- Inner dark shield core -->
+    <path
+        android:fillColor="@color/adveil_icon_shield_fill"
+        android:pathData="M54,27.5L35,35.4V51.5C35,63.9 43.1,75.2 54,79.8C64.9,75.2 73,63.9 73,51.5V35.4L54,27.5Z" />
+    <!-- Stylized veiled eye glyph -->
+    <path
+        android:fillColor="@color/adveil_icon_shield_accent"
+        android:pathData="M41,51.5C44.2,45.8 48.8,43 54,43C59.2,43 63.8,45.8 67,51.5C63.8,57.2 59.2,60 54,60C48.8,60 44.2,57.2 41,51.5Z" />
+    <!-- Diagonal blackout veil slash -->
+    <path
+        android:fillColor="@color/adveil_icon_slash"
+        android:pathData="M40,65.5L65.5,40L68,42.5L42.5,68Z" />
+</vector>
