@@ -12,10 +12,10 @@ android {
 
     defaultConfig {
         applicationId = "com.adveil.app"
-        minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        minSdk = 21
+        targetSdk = 31
+        versionCode = 2
+        versionName = "1.0.1-compat"
     }
 
     buildFeatures {
@@ -38,6 +38,10 @@ android {
     }
 
     signingConfigs {
+        getByName("debug") {
+            enableV1Signing = true
+            enableV2Signing = true
+        }
         create("release") {
             storeFile = rootProject.file("keystore/adveil-release.jks")
             storePassword = System.getenv("ADVEIL_STORE_PASS") ?: "adveil2026release"
